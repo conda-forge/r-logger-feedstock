@@ -3,7 +3,7 @@
 
 package:
   name: r-logger
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 30e588759d5d332cd0dd73be762475deaafae1e341424d0b4ad207b9d77259e3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
